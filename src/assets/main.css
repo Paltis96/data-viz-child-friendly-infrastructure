@@ -1,0 +1,48 @@
+@import 'maplibre-gl/dist/maplibre-gl.css';
+@import "tailwindcss";
+
+@theme inline {
+  --color-surface: var(--ui-surface);
+  --color-surface-raised: var(--ui-surface-raised);
+  --color-line: var(--ui-line);
+  --color-overlay: var(--ui-overlay);
+  --color-fg: var(--ui-fg);
+  --color-fg-strong: var(--ui-fg-strong);
+  --color-fg-muted: var(--ui-fg-muted);
+  --color-fg-subtle: var(--ui-fg-subtle);
+  --color-accent: var(--ui-accent);
+  --color-accent-hover: var(--ui-accent-hover);
+  --color-accent-active: var(--ui-accent-active);
+  --color-on-accent: var(--ui-on-accent);
+  --color-neutral: var(--ui-neutral);
+  --color-value-price: var(--ui-value-price);
+}
+
+#app, body ,html {
+width: 100%;
+height: 100%;
+overflow: hidden;
+background-color: var(--ui-surface);
+}
+
+/* width */
+::-webkit-scrollbar {
+    width: 6px;
+    
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: var(--ui-surface);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: var(--ui-scroll-thumb);
+    border-radius: 5px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: var(--ui-scroll-thumb-hover);
+}

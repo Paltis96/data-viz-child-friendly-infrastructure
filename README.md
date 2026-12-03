@@ -1,7 +1,7 @@
 # Kyiv family quality map
 
 An interactive map that scores each part of Kyiv from 0 to 100 for living with a child:
-a total score and six group scores. The interface is in Ukrainian.
+a total score and six group scores.
 
 Built with Vue 3, Vite, Tailwind CSS and MapLibre GL JS.
 
